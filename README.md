@@ -1,4 +1,11 @@
-<div align="center">
+
+
+
+### New AI Tools
+| Name | Description | Links | Fees |
+| --- | --- | --- | --- |
+| AI Visibility Lab | Measure and improve how your brand appears in ChatGPT, Perplexity, and other AI answer engines. | [URL](https://answervisibilitylab.com) | Free/Paid |
+| Free AI Icon Generator | Create AI-generated icons from text prompts for free. | [URL](https://freeaiicongenerator.com/) | Free |<div align="center">
     <h1>Awesome AI Tools</h1>
     <a href="https://awesome.re"><img src="https://awesome.re/badge.svg"/></a>
     <br>
@@ -182,10 +189,7 @@ This repo collects awesome AI tools. Welcome everyone to recommend more awesome 
 | monica | AI assistant that provides help with a variety of tasks such as searching, reading, writing, translating, drawing, and more. Standalone apps and browser plug-ins available| [URL](https://monica.im) <br> [chrome extension](https://chromewebstore.google.com/detail/monica-your-ai-copilot-po/ofpnmcalabcbjgholdjcjblkibolbppb)|Free/Paid|
 | ollama |Get up and running with Llama 2, Mistral, Gemma, and other large language models.|[Github](https://github.com/ollama/ollama) ![GitHub Repo stars](https://img.shields.io/github/stars/ollama/ollama?style=social)| Free |
 | openai/openai-python | The official Python library for the OpenAI API, It is generated from [OpenAI specification ](https://github.com/openai/openai-openapi) with [Stainless](https://stainlessapi.com/) | [Github](https://github.com/openai/openai-python)![GitHub Repo stars](https://img.shields.io/github/stars/openai/openai-python?style=social)| Free, need OpenAI [apikey](https://platform.openai.com/account/api-keys) |
-|sashabaranov/go-openai|This library provides unofficial Go clients for OpenAI API. support:  ChatGPT, GPT-3, GPT-4, DALL·E 2|[Github](https://github.com/sashabaranov/go-openai)![GitHub Repo stars](https://img.shields.io/github/stars/sashabaranov/go-openai?style=social)|Free|
-|langchain|LangChain is a framework for developing applications powered by language models.|[Github](https://github.com/langchain-ai/langchain) ![GitHub Repo stars](https://img.shields.io/github/stars/langchain-ai/langchain?style=social)|Free|
-|Helicone AI|Helicone is the open-source LLM observability platform for logging, monitoring, and debugging AI applications.|[Github](https://github.com/Helicone/helicone) ![GitHub Repo stars](https://img.shields.io/github/stars/Helicone/helicone?style=social)|Free|
-|WFGY ProblemMap|Open-source RAG failure-mode checklist and diagnostics toolkit for LLM pipelines (data, embeddings, retrievers, tools, evaluation). MIT-licensed and used by several labs and infra projects as a practical RAG debugging guide.|[Github](https://github.com/onestardao/WFGY/blob/main/ProblemMap/README.md) ![GitHub Repo stars](https://img.shields.io/github/stars/onestardao/WFGY?style=social)|Free|
+|sashabaranov/go-openai|This library provides unofficial Go clients for OpG debugging guide.|[Github](https://github.com/onestardao/WFGY/blob/main/ProblemMap/README.md) ![GitHub Repo stars](https://img.shields.io/github/stars/onestardao/WFGY?style=social)|Free|
 |ChatGPT-Next-Web|One-Click to get a well-designed cross-platform ChatGPT web UI, with GPT3, GPT4 & Gemini 3.5 Flash support.|[Github](https://github.com/ChatGPTNextWeb/ChatGPT-Next-Web) ![GitHub Repo stars](https://img.shields.io/github/stars/ChatGPTNextWeb/ChatGPT-Next-Web?style=social)|Free|
 | screenshot-to-code | Converts screenshots, mockups, Figma designs, and screen recordings into clean, functional code. Supports multiple AI models (Gemini 3 Flash, GPT-5.5, Claude Opus 4.8) and output stacks (HTML+Tailwind, React, Vue, Bootstrap, etc.). Also supports URL cloning and video-to-code conversion. | [GitHub](https://github.com/abi/screenshot-to-code) ![GitHub Repo stars](https://img.shields.io/github/stars/abi/screenshot-to-code?style=social)| Free, requires API keys (OpenAI/Anthropic/Gemini recommended)|
 | Chatbox | Desktop application that uses ChatGPT API (OpenAI API) to store all chat messages and prompts locally, thus reducing the risk of data loss. A bit more stable to use than the web version| [GitHub](https://github.com/Bin-Huang/chatbox) ![GitHub Repo stars](https://img.shields.io/github/stars/Bin-Huang/chatbox?style=social)| Free, requires [apikey with OpenAI](https://platform.openai.com/account/api-keys)|
@@ -414,3 +418,10 @@ Interested in sponsoring this project? Feel free to reach out!
 </div>
 
 [![Star History](https://api.star-history.com/svg?repos=ikaijua/Awesome-AITools&type=Date)](https://star-history.com/#ikaijua/Awesome-AITools&Date)
+
+
+### New AI Tools
+| Name | Description | Links | Fees |
+| --- | --- | --- | --- |
+| AI Visibility Lab | Measure and improve how your brand appears in ChatGPT, Perplexity, and other AI answer engines. | [URL](https://answervisibilitylab.com) | Free/Paid |
+| Free AI Icon Generator | Create AI-generated icons from text prompts for free. | [URL](https://freeaiicongenerator.com/) | Free |
